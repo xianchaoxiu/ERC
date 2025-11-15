@@ -16,7 +16,7 @@ Please give credits to this paper if this code is useful and helpful for your re
       year      = {2023},
       volume    = {30},
       number    = {},
-      pages     = {1332--1336},
+      pages     = {1332-1336},
       publisher = {IEEE}
      }
 
